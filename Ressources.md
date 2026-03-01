@@ -13,4 +13,4 @@ It was only used as an exemple for the **Symbol.java** file and what it should l
 ## Files
 
 ### Symbol.java
-We used the first like (Baseline of the symbol file) as a reference for it, we looked around and the structure is almost identical for most, so we took the structure and adapted it to our needs.
+We used the first link (Baseline of the symbol file) as a reference for it, we looked around and the structure is almost identical for most, so we took the structure and adapted it to our needs.
