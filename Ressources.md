@@ -13,4 +13,4 @@ It was only used as an exemple for the **Symbol.java** file and what it should l
 ## Files
 
 ### Symbol.java
-We used the first link (Baseline of the symbol file) as a reference for it, we looked around and the structure is almost identical for most, so we took the structure and adapted it to our needs.
+We used the first link (Baseline of the symbol file) as a reference for it, we looked around and the structure for most Token's file are almost identical for most projects, so we took the liberty to use it and adapt it to our needs.
