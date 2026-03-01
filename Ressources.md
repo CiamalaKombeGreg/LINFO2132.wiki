@@ -1,5 +1,7 @@
 # Informations and ressources
 
+Almost everything in the usage of ressources will be added here in so form or context.
+
 ***
 
 ## Links
